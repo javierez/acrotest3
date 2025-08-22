@@ -1,0 +1,2225 @@
+
+<!DOCTYPE HTML>
+
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head id="ctl00_Head1"><title>
+	R3 Inmobiliaria: La mayor Inmobiliaria de León
+</title>
+<link rel='stylesheet' rel='preload' href='/Portals/inmor3/css/bootstrap/css/bootstrap.min.css' media='screen' />
+<script src='/app_support/js/jquery-1.11.1.min.js'></script>
+
+<meta name="format-detection" content="telephone=no" />
+<meta name="title" content="R3 Inmobiliaria: La mayor Inmobiliaria de León" />
+<meta name="description" content="Más de 2.000 inmuebles en venta y alquiler: casas, pisos, locales, naves industriales, chalets, oficinas, solares..." />
+<meta http-equiv="content-language" content="es" /><link rel="stylesheet" href="/app_support/pdcc/1.5.4/pdcc.gdpr.es_pdcc.min.css">
+<script src="/app_support/pdcc/1.5.4/pdcc.gdpr.es_pdcc.min.js"></script>
+<script type="text/javascript">
+PDCookieConsent.config({
+	"brand": {
+		"dev" : false,
+		"name": "",
+		"url" : ""
+	},
+	"cookiePolicyLink": "",
+	"passList" : [],
+	"showBadges" : true,
+	"styles": {
+		"primaryButton": {
+		},
+		"secondaryButton": {
+		}
+	}
+});
+</script>
+
+<script src='/app_support/js/jquery.isotope.pkgd.min.js' ></script>
+<script src='/app_support/js/jquery.easing.1.3.js'></script>
+<script src='/app_support/js/jssor/js/jssor.slider.mini.js'></script>
+<script src='/app_support/js/bootstrap-select.js'></script>
+
+<script src='/app_support/js/jquery.simplePagination.js'></script>
+<!-- Meta -->   
+<meta charset='UTF-8' />
+<meta name='apple-mobile-web-app-capable' content='yes'>
+<meta name='viewport' content='user-scalable=no, width=device-width, initial-scale=1.0, maximum-scale=1.0' />
+<meta http-equiv='Content-Type' content='text/html; charset=UTF-8' />
+<link href='//fonts.googleapis.com/css?family=Khand:300,400,700|Open+Sans|Roboto:300,700,300italic,400|Varela+Round' rel='stylesheet' type='text/css'>
+<link href='//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css' rel='stylesheet'>
+<link rel='stylesheet' href='/app_support/css/glyphicons_1.9.2/css/glyphicons.css' type='text/css' media='screen' />
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap" rel="stylesheet"><link href="//static.mobiliagestion.es/app_support/mobilia_font/mobilia.css" rel="stylesheet">
+<link rel="stylesheet" href="/Design/Themes/r32022/zen.css" type="text/css"/>
+
+<link rel="shortcut icon" type="image/ico" href="/favicons/inmor3/favicon.ico"/>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src='https://www.googletagmanager.com/gtag/js?id=G-WHDNN7CRGC'></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WHDNN7CRGC');
+</script>
+
+            <meta name='mobile-web-app-capable' content='yes'>
+            <meta name='viewport' content='user-scalable=no, width=device-width, initial-scale=1.0,maximum-scale=1.0' /><link rel="stylesheet" type="text/css" media="screen" href="/app_support/js/RevolutionSlider-1.4.5/css/style.css" /><link rel="stylesheet" type="text/css" media="screen" href="/app_support/js/RevolutionSlider-1.4.5/css/settings.css" /><link rel="stylesheet" type="text/css" media="screen" href="/app_support/js/selectpicker-1.12.4/css/bootstrap-select.min.css" /><link rel="stylesheet" type="text/css" media="screen" href="/design/themes/InmoBS3/bootstrap/css/bootstrap-datetimepicker.min.css" /><link id="ctl00_openlayer_5" rel="stylesheet" type="text/css" media="screen" href="//static.mobiliagestion.es/app_support/openlayers5/ol.css" /><link id="ctl00_DataTables_1_10_4" rel="stylesheet" type="text/css" media="screen" href="//static.mobiliagestion.es/app_support/js/DataTables-1.10.4/media/css/jquery.dataTables.min.css" /><link id="ctl00_owl_2_3_4" rel="stylesheet" type="text/css" media="screen" href="//static.mobiliagestion.es/app_support/owl_2.3.4/assets/owl.carousel.min.css" />
+<!-- Metas del Contexto -->
+<meta property="og:title" content="R3 Inmobiliaria: La mayor Inmobiliaria de León" />
+<meta property="og:description" content="Más de 2.000 inmuebles en venta y alquiler: casas, pisos, locales, naves industriales, chalets, oficinas, solares..." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.inmobiliariar3.com/" />
+<meta name="twitter:title" content="R3 Inmobiliaria: La mayor Inmobiliaria de León" />
+<meta name="twitter:description" content="Más de 2.000 inmuebles en venta y alquiler: casas, pisos, locales, naves industriales, chalets, oficinas, solares..." />
+<meta property="og:image" content="https://www.inmobiliariar3.com/Portals/inmor3/Images/logos/logoOg.jpg" />
+<!-- Fin Metas del Contexto -->
+</head>
+<body id="ctl00_body1">
+    
+    <form method="post" action="/" id="aspnetForm">
+<div class="aspNetHidden">
+<input type="hidden" name="ctl00_radScriptManager1_TSM" id="ctl00_radScriptManager1_TSM" value="" />
+<input type="hidden" name="ctl00_ctl01_TSSM" id="ctl00_ctl01_TSSM" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="nZLBVsyGPo/rYrv/r5HzqxnnncS1EfXBe8fY1YsrAAfVF1e3xKQ4xpvdbVVuQNDC/QfvX/VLY45GBaNc/d+XTKiiVlX4TVcHW5k0cPt2MU50Vhyl25UItYEydzpxHg1JKYuz0jcQkSrZsHRflL2F8k6uTOlgdvX/UZ8Essw/REEoab+9yxU/ig1LzdM87E6M2JeoY5HxkptkZhyXAomgEkCbR461zX28tGig9+7+3qCXdlGqqCLPwn/aOp8nMs8p+gA6LEw6VmmQcJjpudXgwkALA7mzLP3FUlp1adKseZmYG8iqkdQ7hmbSySJZYYdWjr+uBydW+OQ9RjzwRaU+ppkWdtKt4uCZj+XA2x/TrOb7+riE9ieJLTEVEs2XeUKZoIsMfjIKPyzbj8DubilxTjstUW8opDh/sNfQ+e9Y9FXbA9S8l+zdRHGsUhfIaEHSE9MCthMjmhcGg01CWJN3l5MKh0G2kgv4t+zKHwIKSVm1AraFrXG3gxIDwDyN5oSbcoAyV8Q4MDd9PdUcOiQfh1lkUd56nwQrDSu+2lX9HyD1tFWYoJyGq8BE4mvEunRF3qug2tjto8/82pozT60rbR3/EGbE5voUvfh1zTw7aoZTKrO7u/xK3/2Po5XQx4usSLVS+5Uk4BnJrh+NlDvw/z3RRl2tMWnEH7JXAy3NcMvy9iUtT7Cw8KFygjkp/xTg7sJtEbkgfwlKuLmngiC7ccqLFGHnlcx3kja2WVcarBVXcdTTkOOmZR94inyDEOw7lY3hUvywqcS/+DZCn73GaNnifVRqi+HR+3To6/kSiDB17jO4qY60Sb6kFa0Ac/+cnGQW5ELgiXG4UGu16Xwfl1R1SVx9+CxK4gH/aZ7/PcqSqaliRNAKo9YIkZLA2Ya0SRiarva92KIGCBTEK60XhlVAalqUcaLgYG0rB0sr57c=" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZNn0uitUD1rW-QxCXfdx6n9r6Fln8hkuq1wv2GYyqZK9COsVITXAJy0I8HfrSRc-U-apuZzzr4EPOXS51YrDgZt6288cstXWthdxC8n8DPAT0&amp;t=638628279619783110" type="text/javascript"></script>
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl00_radScriptManager1_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aes%3a95047a2c-8908-49e3-b68e-d249be89f134%3aea597d4b%3ab25378d2%3bTelerik.Web.UI%2c+Version%3d2020.1.219.45%2c+Culture%3dneutral%2c+PublicKeyToken%3d121fae78165ba3d4%3aes%3abb184598-9004-47ca-9e82-5def416be84b%3a16e4e7cd%3aed16cbdc" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+</div>
+    <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$radScriptManager1', 'aspnetForm', ['tctl00$ctl02SU',''], ['ctl00$radScriptManager1',''], [], 90, 'ctl00');
+//]]>
+</script>
+<input type="hidden" name="ctl00$radScriptManager1" id="ctl00_radScriptManager1" />
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.setServerId("ctl00_radScriptManager1", "ctl00$radScriptManager1");
+Sys.Application._enableHistoryInScriptManager();
+//]]>
+</script>
+<!-- 2020.1.219.45 --><div id="ctl00_ctl02SU">
+	<span id="ctl00_ctl02" style="display:none;"></span>
+</div>
+    
+    <div id="Chrome" class="Chrome119 Chrome119.0 lang-es">
+    <div id="pID66574">
+    
+    <div id="ctl00_pSMasterContent_ctl00_ZenContentHeader" class="HeaderPane">
+	<div id="mID118514" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap ">
+
+
+<style>
+
+
+
+</style>
+ 
+<div class="cabeceraContainer bg_cabecera">
+	
+<div class="cabecera_titulosm visible-sm visible-xs"></div>
+	<div class="cabeceraPagina">
+		<div class="container">
+			<div class="row">               
+				<div class="col-xs-3"></div>
+				<div class="col-xs-12 datosCabecera text-right">
+					<span style="" class="pull-right ">
+						Llámanos :&nbsp;<a href="tel:987222333" >
+							 987 222 333</a>&nbsp;&nbsp;
+							</span>
+					<span style="display:none !important;" class="pull-right hidden-md hidden-sm hidden-xs">
+						<a href="tel:" >&nbsp; </a>&nbsp;&nbsp;</span>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+    <div class="cabeceraMenu" data-spy="affix">
+        <div class="container anchoMenu">
+            <div class="row">
+                <div class="col-xs-12">  
+					
+                    <nav class="navbar navbar-default" role="navigation">
+                        <div class="container-fluid">
+                        <div class="row">
+							<div class="cabeceraLogo ">
+								<a href="/"><img src="/Portals/inmor3/Images/logo.png"></a>
+							</div>
+							<div class="cabeceraLogo_affix ">
+								<a href="/"><img src="/Portals/inmor3/Images/logo.png"></a>
+							</div>
+                        <div class="telefono pull-left hidden"><span><i class="fa fa-volume-control-phone"></i> <a href="tel:987222333" class="nounderline">987 222 333</a></span></div>
+							<div class="navbar-header">
+								<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-collapse-1">
+									<span class="sr-only">Toggle navigation</span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+								</button>
+							</div> 
+                                           
+							<div class="navbar-collapse collapse" id="bs-collapse-1">
+                            <div class="row">
+								<ul class="nav navbar-nav anim" id="EnlacesMenu">
+									<li class='active '><a href="/" class="anim" >Inicio</a></li>
+									<li class='dropdown ' >
+										<a href="#" class="anim dropdown-toggle" data-toggle="dropdown" >Venta <span class="caret"></span></a>
+										<ul class="dropdown-menu menuBlock" role="menu">
+										<li><a href='/es/venta-pisos'>Pisos</a></li><li><a href='/es/venta-casas'>Casas</a></li><li><a href='/es/venta-locales'>Locales</a></li><li><a href='/es/venta-oficinas'>Oficinas</a></li><li><a href='/es/venta-garajes'>Garajes</a></li><li><a href='/es/venta-naves'>Naves</a></li><li><a href='/es/venta-parcela'>Parcelas</a></li><li><a href='/es/venta-edificios_singulares'>Edificios Singulares</a></li>
+										</ul>
+									</li>
+									<li class='dropdown '>
+										<a href="#" class="anim dropdown-toggle" data-toggle="dropdown" >Alquiler <span class="caret"></span></a>
+										<ul class="dropdown-menu menuBlock" role="menu">
+										<li><a href='/es/alquiler-pisos'>Pisos</a></li><li><a href='/es/alquiler-casas'>Casas</a></li><li><a href='/es/alquiler-locales'>Locales</a></li><li><a href='/es/alquiler-oficinas'>Oficinas</a></li><li><a href='/es/alquiler-garajes'>Garajes</a></li><li><a href='/es/alquiler-naves'>Naves</a></li><li><a href='/es/alquiler-parcela'>Parcelas</a></li>
+										</ul>
+									</li>
+             
+                 <!--<li class=' '><a href="/multimedia" class="anim" >Multimedia</a></li>-->
+                 <li class=' '><a href="/promociones" class="anim" >Promociones</a></li>
+				 <li class=' '><a href="/comercializados" class="anim" >Comercializados</a></li>
+
+                    
+                    <!--<li class=''><a href="/blog">Blog</a></li>  -->    
+                    
+                                        
+                    <li class=' '><a href="/contacto" class="anim" >Contacto</a></li>
+<!------------->
+                    <li class="visible-xs visible-sm telefonoCollapsed">
+                    	<span class="telefono"><i class="fa fa-phone"></i> <strong> <a class="text-primary" href="tel:987222333">+987 222 333</a></strong></span>
+					</li>
+									<!--IDIOMAS NORMAL-->
+                                    <li style="display:none !important;" class="hidden-xs hidden-sm hidden-md show-lg">
+                                        <div class="dropdown  pull-right">
+                                            <button class="btn-lang btn-default-lang dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                                <img src="/images/Flags/es_24x24.png" />
+                                                <span class="caret"></span></button>
+                                            <ul class="dropdown-menu pull-right" style="min-width: auto;">
+                                                <li><a href="/es" class="nounderline">
+                                                    <img src="/images/Flags/es_24x24.png" /></a></li>
+                                                
+                                            </ul>
+                                        </div>
+                                    </li>
+									<!--LÍNEA SEPARADORA SÓLO EN MÓVIL-->
+
+									<li class="show-xs show-sm show-md hidden-lg lineaSeparadoraMovilMenu"></li>
+
+									<!--TELÉFONOS MÓVIL-->
+									<li class="show-xs show-sm show-md hidden-lg">
+										<div class="telefonosMovil text-left">
+											<a href="tel:987222333" > 987 222 333</a>
+										</div>
+									</li>
+
+                                    <!--REDES SOCIALES-->
+                                    <li class="show-xs show-sm show-md hidden-lg">
+                                        <div class="text-left redes-small text-left ">
+                                            <a style="" href="https://www.instagram.com/inmobiliaria.r3" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                                            <a style="" href="https://www.facebook.com/inmobiliariar3" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                                            <a style="" href="https://twitter.com/InmobiliariaR3" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+                                            <a style="" href="https://www.youtube.com/channel/UCFZNG1MmdYXKpasqiUbMvUw" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a>
+                                            <a style="display:none !important;" href="" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                                            <a style="display:none !important;" href="" target="_blank"><i class="mob mob-tik-tok" aria-hidden="true"></i></a>
+                                        </div>
+                                    </li>
+
+									<!--IDIOMAS MÓVIL-->
+                                    <li style="display:none !important;" class="show-xs show-sm show-md hidden-lg">
+                                        <div class="text-left idiomas-small text-left ">
+                                            
+                                            <a href="/es" class="nounderline">
+                                                <img src="/images/Flags/es_24x24.png" /></a>&nbsp;
+											
+                                        </div>
+
+                                    </li>
+								</ul>
+                                </div>
+                            </div>
+                            </div>
+						</div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+		<div class="cabecera_titulolg hidden-sm hidden-xs"></div>
+    </div>
+	
+	<div class="cabecera_backgund-color"></div>
+	
+	</div>
+
+
+<script type="text/javascript">
+    $('#bs-collapse-1').on('show.bs.collapse', function () {
+        $('.nav-justified').addClass('nav-stacked');
+    });
+
+    //Unstack menu when not collapsed
+    $('#bs-collapse-1').on('hide.bs.collapse', function () {
+        $('.nav-justified').removeClass('nav-stacked');
+    });
+</script>
+
+<script type="text/javascript">
+	/*
+	 *	SCRIPT PARA CONFIGURAR AFFIX DEL MENU SUPERIOR
+	 */
+	$(document).ready(function () {
+		setAffixMenu();
+	});
+
+	$(window).resize(setAffixMenu);
+
+	function setAffixMenu() {
+		var cabeceraHeight = $('.cabeceraPagina').height() + $('.cabeceraMenu').height();
+		$('.cabeceraContainer').css('min-height', cabeceraHeight + 'px');
+
+		$('.cabeceraMenu').affix({
+			offset: {
+				top: function () {
+					return (this.top = $('.cabeceraPagina').outerHeight(true))
+				}
+			}
+		})
+	}
+</script>
+
+</div><div id="mID118517" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap marginTop-slider container">
+
+
+<section>
+    <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+				
+		<!-- Wrapper for slides -->
+		<div class="carousel-inner" role="listbox">
+			
+					<div class="item  active" style="background-image: url(/Portals/inmor3/Images/slides/2982/522064c2-4dbd-49e5-998e-a5b2930b34d0.jpg)">
+						<div class="container-fluid texto-content">
+                            <div class="row texto-row">
+							    <div class="col-xs-12">
+								    <div class="titulo text-right"><span>Edificio Londres ¡Últimas viviendas!</span></div>
+								    <div class="subTitulo text-right"><span>Rodeadas de zonas verdes, visite piso piloto</span></div>
+                                    <div class="text-center"><a href='https://www.inmobiliariar3.com/es/promo-26' target='_self' class="btn btn-primary btn-lg">Ampliar Información</a></div>
+							    </div>
+						    </div>
+                        </div>
+						
+					</div>
+				
+					<div class="item  " style="background-image: url(/Portals/inmor3/Images/slides/1841/d2b0234a-208d-47a2-9b15-a9e15b0d9cd8.jpeg)">
+						<div class="container-fluid texto-content">
+                            <div class="row texto-row">
+							    <div class="col-xs-12">
+								    <div class="titulo text-right"><span>Chalets individuales PASSIVHAUS</span></div>
+								    <div class="subTitulo text-right"><span>Tu casa eficiente, tu vida saludable</span></div>
+                                    <div class="text-center"><a href='https://www.inmobiliariar3.com/es/promo-17' target='_self' class="btn btn-primary btn-lg">Ampliar Información</a></div>
+							    </div>
+						    </div>
+                        </div>
+						
+					</div>
+				
+					<div class="item  " style="background-image: url(/Portals/inmor3/Images/slides/3930/dab66ed0-deb9-4086-b0f0-823bb9d48e01.jpg)">
+						<div class="container-fluid texto-content">
+                            <div class="row texto-row">
+							    <div class="col-xs-12">
+								    <div class="titulo text-right"><span>Terrace Curve en La Lastra</span></div>
+								    <div class="subTitulo text-right"><span>Nueva promoción enfrente del centro comercial</span></div>
+                                    <div class="text-center"><a href='https://www.inmobiliariar3.com/es/promo-34' target='_self' class="btn btn-primary btn-lg">Ampliar Información</a></div>
+							    </div>
+						    </div>
+                        </div>
+						
+					</div>
+				
+					<div class="item  " style="background-image: url(/Portals/inmor3/Images/slides/1934/acf6f4d3-0669-4f86-b006-4bc648b5d815.jpg)">
+						<div class="container-fluid texto-content">
+                            <div class="row texto-row">
+							    <div class="col-xs-12">
+								    <div class="titulo text-right"><span>Chalets en La Candamia</span></div>
+								    <div class="subTitulo text-right"><span>Próxima entrega</span></div>
+                                    <div class="text-center"><a href='https://www.inmobiliariar3.com/es/promo-20' target='_self' class="btn btn-primary btn-lg">Ampliar Información</a></div>
+							    </div>
+						    </div>
+                        </div>
+						
+					</div>
+				
+		</div>
+		
+		<!-- Controls -->
+		<a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+			<i class="mob mob-left" aria-hidden="true"></i>
+			<span class="sr-only">Previous</span>
+		</a>
+		<a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+			<i class="mob mob-right" aria-hidden="true"></i>
+			<span class="sr-only">Next</span>
+		</a>
+	</div>
+</section>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.carousel').carousel();
+
+        // Centramos los contenidos
+        $.each($('#carousel-example-generic .item'), function (index, item) {
+
+            //Se oculta el padding-top, para que permanezca inutilizado y que se puedan modificar los CSS de manera normal.
+            //var paddingTop = ($(this).height() - $(this).find('.row').height()) / 2;
+            //$(this).find('.row').css('padding-top', paddingTop + 'px');
+            $(this).find('.row').fadeIn('fast');
+        });
+    });
+</script>
+
+</div><div id="mID118518" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap marginTop-buscador">
+
+
+
+<div class="buscadorPagina collapse in bg-primary" id="collapseBuscador">
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 col-sm-4 col-md-2 campoBuscador buscadorReferencia">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 col-sm-12">Ref</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <input name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$txtReferencia" type="text" maxlength="12" id="txtReferencia" tabindex="1" class="form-control" placeholder="Ref." />
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-4 col-md-2 campoBuscador buscadorTipoOperacion">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 col-sm-12">Busco</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <img src="/Portals/inmor3/Images/miniIco03.png" class="hidden-xs hidden-sm IcoCompra"><select name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$ddlTiposOperacion" id="ddlTiposOperacion" tabindex="2" class="form-control selectpicker" data-dropup-auto="false">
+		<option selected="selected" value="venta" data-operacion="venta">Compra</option>
+		<option value="alquiler" data-operacion="alquiler">Alquiler</option>
+		<option value="traspaso" data-operacion="traspaso">Traspaso</option>
+
+	</select>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-4 col-md-2 campoBuscador buscadorTipoInmueble">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 col-sm-12">Tipo</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <img src="/Portals/inmor3/Images/miniIco01.png" class="hidden-xs hidden-sm IcoTipo"><select size="4" name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$ddlFamiliasInmueble" multiple="multiple" id="ddlFamiliasInmueble" tabindex="3" class="form-control selectpicker" data-size="12" data-dropup-auto="false" title="Tipo inmueble">
+		<option value="pisos">Pisos</option>
+		<option value="casas">Casas</option>
+		<option value="locales">Locales</option>
+		<option value="oficinas">Oficinas</option>
+		<option value="garajes">Garajes</option>
+		<option value="naves">Naves</option>
+		<option value="parcela">Parcelas</option>
+		<option value="edificios_singulares">Edificios Singulares</option>
+
+	</select>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-4 col-md-4 campoBuscador buscadorPoblacion">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 col-sm-12">En</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <img src="/Portals/inmor3/Images/miniIco02.png" class="hidden-xs IcoLocalizacion"><select size="4" name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$ddlPoblacionesProvincias" multiple="multiple" id="ddlPoblacionesProvincias" tabindex="4" class="form-control selectpicker" data-size="12" data-dropup-auto="false" title="Ubicación">
+		<option value="asturias" class="nodoPadre" disabled="disabled">Asturias</option>
+		<option value="asturias-oviedo" class="nodoHijo">Oviedo</option>
+		<option value="leon" class="nodoPadre" disabled="disabled">Le&#243;n</option>
+		<option value="leon-arcahueja" class="nodoHijo">Arcahueja</option>
+		<option value="leon-armunia" class="nodoHijo">Armunia</option>
+		<option value="leon-azadinos" class="nodoHijo">Azadinos</option>
+		<option value="leon-campo_y_santibanez" class="nodoHijo">Campo Y Santiba&#241;ez</option>
+		<option value="leon-carbajal_de_la_legua" class="nodoHijo">Carbajal De La Legua</option>
+		<option value="leon-castrillo_de_la_ribera" class="nodoHijo">Castrillo De La Ribera</option>
+		<option value="leon-cembranos" class="nodoHijo">Cembranos</option>
+		<option value="leon-cerezales_del_condado" class="nodoHijo">Cerezales Del Condado</option>
+		<option value="leon-chozas_de_arriba" class="nodoHijo">Chozas De Arriba</option>
+		<option value="leon-ferral_del_bernesga" class="nodoHijo">Ferral Del Bernesga</option>
+		<option value="leon-garrafe_de_torio" class="nodoHijo">Garrafe De Torio</option>
+		<option value="leon-golpejar_de_la_sobarriba" class="nodoHijo">Golpejar De La Sobarriba</option>
+		<option value="leon-grulleros" class="nodoHijo">Grulleros</option>
+		<option value="leon-la_baneza" class="nodoHijo">La Ba&#241;eza</option>
+		<option value="leon-la_virgen_del_camino" class="nodoHijo">La Virgen del Camino</option>
+		<option value="leon-leon" class="nodoHijo">Le&#243;n</option>
+		<option value="leon-lorenzana" class="nodoHijo">Lorenzana</option>
+		<option value="leon-mansilla_de_las_mulas" class="nodoHijo">Mansilla De Las Mulas</option>
+		<option value="leon-montejos_del_camino" class="nodoHijo">Montejos Del Camino</option>
+		<option value="leon-navatejera" class="nodoHijo">Navatejera</option>
+		<option value="leon-onzonilla" class="nodoHijo">Onzonilla</option>
+		<option value="leon-oteruelo_de_la_valdoncina" class="nodoHijo">Oteruelo De La Valdoncina</option>
+		<option value="leon-palazuelo_de_torio" class="nodoHijo">Palazuelo De Torio</option>
+		<option value="leon-pardave" class="nodoHijo">Pardave</option>
+		<option value="leon-pobladura_de_bernesga" class="nodoHijo">Pobladura De Bernesga</option>
+		<option value="leon-pola_de_gordon_la" class="nodoHijo">Pola De Gordon, La</option>
+		<option value="leon-puente_villarente" class="nodoHijo">Puente Villarente</option>
+		<option value="leon-quintana_de_raneros" class="nodoHijo">Quintana De Raneros</option>
+		<option value="leon-ribaseca" class="nodoHijo">Ribaseca</option>
+		<option value="leon-riosequino_de_torio" class="nodoHijo">Riosequino De Torio</option>
+		<option value="leon-robledo_de_la_valdoncina" class="nodoHijo">Robledo De La Valdoncina</option>
+		<option value="leon-robledo_de_torio" class="nodoHijo">Robledo De Torio</option>
+		<option value="leon-san_andres_del_rabanedo" class="nodoHijo">San Andr&#233;s del Rabanedo</option>
+		<option value="leon-san_feliz_de_torio" class="nodoHijo">San Feliz De Torio</option>
+		<option value="leon-san_martin_del_camino" class="nodoHijo">San Martin Del Camino</option>
+		<option value="leon-san_miguel_del_camino" class="nodoHijo">San Miguel Del Camino</option>
+		<option value="leon-santa_olaja_de_la_ribera" class="nodoHijo">Santa Olaja De La Ribera</option>
+		<option value="leon-santovenia_de_la_valdoncina" class="nodoHijo">Santovenia De La Valdoncina</option>
+		<option value="leon-sariegos_del_bernesga" class="nodoHijo">Sariegos Del Bernesga</option>
+		<option value="leon-toldanos" class="nodoHijo">Toldanos</option>
+		<option value="leon-torneros_del_bernesga" class="nodoHijo">Torneros Del Bernesga</option>
+		<option value="leon-trobajo_del_camino" class="nodoHijo">Trobajo del Camino</option>
+		<option value="leon-trobajo_del_cerecedo" class="nodoHijo">Trobajo Del Cerecedo</option>
+		<option value="leon-valdefresno" class="nodoHijo">Valdefresno</option>
+		<option value="leon-valdelafuente" class="nodoHijo">Valdelafuente</option>
+		<option value="leon-valdesogo_de_abajo" class="nodoHijo">Valdesogo De Abajo</option>
+		<option value="leon-valdesogo_de_arriba" class="nodoHijo">Valdesogo De Arriba</option>
+		<option value="leon-valverde_de_la_virgen" class="nodoHijo">Valverde De La Virgen</option>
+		<option value="leon-vecilla_de_curueno_la" class="nodoHijo">Vecilla De Curue&#241;o, La</option>
+		<option value="leon-vilecha" class="nodoHijo">Vilecha</option>
+		<option value="leon-villabalter" class="nodoHijo">Villabalter</option>
+		<option value="leon-villacedre" class="nodoHijo">Villacedre</option>
+		<option value="leon-villadangos_del_paramo" class="nodoHijo">Villadangos Del Paramo</option>
+		<option value="leon-villamoros_de_las_regueras" class="nodoHijo">Villamoros De Las Regueras</option>
+		<option value="leon-villanueva_del_arbol" class="nodoHijo">Villanueva Del Arbol</option>
+		<option value="leon-villanueva_del_carnero" class="nodoHijo">Villanueva Del Carnero</option>
+		<option value="leon-villaobispo_de_las_regueras" class="nodoHijo">Villaobispo De Las Regueras</option>
+		<option value="leon-villaquilambre" class="nodoHijo">Villaquilambre</option>
+		<option value="leon-villarrodrigo_de_las_regueras" class="nodoHijo">Villarrodrigo De Las Regueras</option>
+		<option value="leon-villasinta" class="nodoHijo">Villasinta</option>
+		<option value="leon-villaturiel" class="nodoHijo">Villaturiel</option>
+		<option value="leon-viloria_de_la_jurisdicion" class="nodoHijo">Viloria De La Jurisdicion</option>
+		<option value="valladolid" class="nodoPadre" disabled="disabled">Valladolid</option>
+		<option value="valladolid-tordesillas" class="nodoHijo">Tordesillas</option>
+
+	</select>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-4 col-md-4 campoBuscador buscadorHabitaciones" style="display: none;">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 col-sm-12">Habitaciones</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <select name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$ddlHabitacionesMin" id="ddlHabitacionesMin" tabindex="6" class="form-control selectpicker" data-dropup-auto="false">
+		<option value="">Elegir habitaciones</option>
+		<option value="1">1 o m&#225;s</option>
+		<option value="2">2 o m&#225;s</option>
+		<option value="3">3 o m&#225;s</option>
+		<option value="4">4 o m&#225;s</option>
+		<option value="5">5 o m&#225;s</option>
+
+	</select>
+                    </div>
+                </div>
+            </div>
+            <div style="display:none;" class="col-xs-12 col-sm-4 col-md-2 campoBuscador buscadorPrecio">
+                <div class="row">
+                    <!--<div class="nombreCampo col-xs-12 col-sm-12">Precio</div>
+                    <div class="col-xs-12 col-sm-12">
+                        <div class="input-group">
+                            <input name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$txtPrecioMin" type="text" id="txtPrecioMin" tabindex="9" class="form-control currencyFormat" placeholder="Desde €" />
+                            <span class="input-group-addon" style="width:0px; padding:0px; border:0px"></span>
+                            <input name="ctl00$pSMasterContent$ctl00$ZenContentHeader$_Mid118518$ctl01$txtPrecioMax" type="text" id="txtPrecioMax" tabindex="10" class="form-control currencyFormat" placeholder="Hasta €" />
+                        </div>                        
+                    </div>-->
+					<div>
+							<img src="/Portals/inmor3/Images/miniIco03.png" class="hidden-xs"><select style="width: 100%;" id="ddlPrecio" class="form-control selectpicker" title='Presupuesto' tabindex="4">
+							</select>
+						</div>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-2 campoBuscador buscadorEnviar">
+                <div class="row">
+                    <div class="nombreCampo col-xs-12 hidden-xs">&nbsp;</div>
+                    <div class="col-xs-12 text-right text-center-sm">
+                        <button id="btnBuscar" class="btn btn-success btn-block" onclick="hazBusqueda();return false"> <span class="">Buscar</span></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div style="display:none !important" class="container visible-xs">
+	<div class="row">
+		<div class="col-xs-12 bg-primary" style="height:6px"></div>
+		<div class="col-xs-12 text-center">
+			<a href="#collapseBuscador" class="btn btn-primary" data-toggle="collapse" id="collapseBuscadorButton"><span class="visible-inline-xs">Buscador </span><i class="fa fa-chevron-up"></i></a>
+		</div>
+	</div>
+</div>
+
+<script type="text/javascript">
+    // Variables globales recibidas por Url
+    var lang = "es";
+    var referenciaUrl = "";
+    var operacionUrl = "";
+    var familiaUrl = "";
+    var tipoUrl = "";
+    var provinciaUrl = "";
+    var poblacionUrl = "";
+    var habitacionesMin = "";
+    
+    var pMin = "";
+    var pMax = "";
+    var precioMin = 0;
+    var precioMax = 0;
+
+    if (pMin != "") {
+        precioMin = parseInt(pMin);
+    }
+    if (pMax != "") {
+        precioMax = parseInt(pMax);
+    }
+    var precio = [ (pMin != "" && pMax != "") ? precioMin +","+ precioMax : ""];
+
+    var caracteristicasInmueble = [''];
+
+    // Funcion que recoge los datos del buscador y establece la URL para realizar la búsqueda
+	function hazBusqueda() {
+		// Eliminamos la informacion de la visualizacion del datatable
+		localStorage.removeItem("datatables_mobilia");
+
+    	var referencia = $("#txtReferencia").val();
+    	// Quitamos los posibles 0
+    	var startIndex = 0;
+    	while (referencia[startIndex] === '0') {
+    		startIndex++;
+    	}
+    	referencia = referencia.substr(startIndex);
+
+        var tipoOperacion = $("#ddlTiposOperacion option:selected").val();
+        var tiposInmueble = $("#ddlFamiliasInmueble").val();
+        var provincias = $("#ddlPoblacionesProvincias").val();
+        var habitacionesMin = $("#ddlHabitacionesMin").val();
+    	var precioMin = $('#ddlPrecio option:selected').data('min');
+    	var precioMax = $('#ddlPrecio option:selected').data('max');
+
+    	if (parseInt(precioMin) > parseInt(precioMax)) {
+    	    precioMax = '';
+    	}
+
+        //Se cargan como valores tanto el texto seo del campo como su id, separados por #
+        //Utilizaremos el id para la petición ajax de los valores relacionados y el texto seo como parte de la url de búsqueda
+        if (tipoOperacion.indexOf('#') > 0)
+            tipoOperacion = tipoOperacion[1];
+
+        //La URL del listado será:
+        //->  /idioma/tipoOperatcion-tipoInmueble-subtipoInmueble/en-provincia-localidad-zona-subzona/con-caracteristica1,caracteristica2,...
+        var tipoUrlListado = "/" + lang;
+        //Tipo de operación
+        if (typeof tipoOperacion !== "undefined" && tipoOperacion != "")
+            tipoUrlListado += "/" + tipoOperacion;
+
+        // Innmueble Familia_Tipo
+        if (typeof tiposInmueble !== "undefined" && tiposInmueble != null) {
+            var tipoInmueble = [];
+            var familiaInmueble = [];
+
+            $.each(tiposInmueble, function (i, item) {
+                if ($.inArray(item.split('-')[0], tipoInmueble) == -1)
+                    tipoInmueble.push(item.split('-')[0]);
+                if ($.inArray(item.split('-')[1], familiaInmueble) == -1)
+                    familiaInmueble.push(item.split('-')[1]);
+            });
+
+            tipoUrlListado += "-" + tipoInmueble.join("~");
+            //tipoUrlListado += "-" + familiaInmueble.join("~");
+        }
+
+        if (typeof provincias !== "undefined" && provincias != null) {
+            tipoUrlListado += "/en";
+            var provinciaInmueble = [];
+            var poblacionInmueble = [];
+
+            $.each(provincias, function (i, item) {
+                if ($.inArray(item.split('-')[0], provinciaInmueble) == -1)
+                    provinciaInmueble.push(item.split('-')[0]);
+                if ($.inArray(item.split('-')[1], poblacionInmueble) == -1)
+                    poblacionInmueble.push(item.split('-')[1]);
+            });
+
+            tipoUrlListado += "-" + provinciaInmueble.join("~");
+            tipoUrlListado += "-" + poblacionInmueble.join("~");
+        }
+
+    	// Caracteristicas
+    	var caracteristicas = [];
+    	
+    	if (precioMin != null && precioMin > 0)
+    	    caracteristicas.push(precioMin + "_precio_min");
+    	if (precioMax != null && precioMax > 0)
+    	    caracteristicas.push(precioMax + "_precio_max");
+
+    	if (caracteristicas.length > 0) {
+    		tipoUrlListado += "/con-";
+    		tipoUrlListado += caracteristicas.join(",");
+    	}
+
+    	//Referencia
+    	if (typeof referencia !== "undefined" && referencia != "")
+    	    tipoUrlListado = "/es/ref-" + referencia;
+
+    	window.location.href = tipoUrlListado;
+    }
+
+    function setSalesValue() {
+        $('#ddlPrecio').html('' +
+            '<option value="1" data-min="0" data-max="50000">0 - 50.000 €</option>' +
+            '<option value="1" data-min="50000" data-max="100000">50.000 - 100.000 €</option>' +
+            '<option value="1" data-min="100000" data-max="150000">100.000 - 150.000 €</option>' +
+            '<option value="1" data-min="200000" data-max="250000">200.000 - 250.000 €</option>' +
+            '<option value="1" data-min="250000" data-max="300000">250.000 - 300.000 €</option>' +
+            '<option value="1" data-min="300000" data-max="400000">300.000 - 400.000 €</option>' +
+            '<option value="1" data-min="400000" data-max="500000">400.000 - 500.000 €</option>' +
+            '<option value="1" data-min="500000" data-max="0">+ 500.000 €</option>').selectpicker('refresh');
+    }
+
+    function setRentValues() {
+        $('#ddlPrecio').html('' +
+			'<option value="1" data-min="" data-max="1000">- 1.000 €</option>' +
+			'<option value="1" data-min="1000" data-max="1500">1.000 - 1.500 €</option>' +
+			'<option value="1" data-min="1500" data-max="2500">1.500 - 2.500 €</option>' +
+			'<option value="1" data-min="2500" data-max="3500">2.500 - 3.500 €</option>' +
+			'<option value="1" data-min="3500" data-max="5000">3.500 - 5.000 €</option>' +
+			'<option value="1" data-min="5000" data-max="0">+ 5.000 €</option>').selectpicker('refresh');
+    }
+
+    /* EVENTOS */                  
+    // DOM READY
+    $(document).ready(function () {
+		// Añadimos info León al selector
+		$('#ddlPoblacionesProvincias').find("option[value='leon-leon']").remove();
+		$('#ddlPoblacionesProvincias').prepend("<option value='' data-divider='true'></option>");
+		$('#ddlPoblacionesProvincias').prepend("<option value='leon-leon' class='nodo-hijo'>León Capital</option>");
+		
+		
+        // Creamos el selectpicker        
+        $('.selectpicker').selectpicker({
+            maxOptionsText: function (numAll, numGroup) {
+                var arr = [];
+                arr[0] = (numAll == 1) ? 'Límite alcanzado ({n} elementos max)' : 'Límite alcanzado ({n} elementos max)';
+                arr[1] = (numGroup == 1) ? 'Group limit reached ({n} item max)' : 'Group limit reached ({n} items max)';
+                return arr;
+            }
+        });
+
+    	// Cambiamos el icono del collapse del buscador
+        $('#collapseBuscadorButton').on('click', function() {
+        	$(this).find('i').toggleClass('fa-chevron-down fa-chevron-up');
+        });
+
+        document.getElementById("txtReferencia").placeholder = 'Referencia';
+        setSalesValue();
+        // Eventos
+        $('#ddlTiposOperacion').on('change', function () {
+            if (this.value == 'venta') {
+                setSalesValue();
+            } else {
+                setRentValues()
+            }
+        });
+        
+    });
+</script>
+
+
+
+</div>
+</div>
+<div class="ThreePanes">
+    <div id="ctl00_pSMasterContent_ctl00_ContentPane" class="ContentPane">
+	<div id="mID164800" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap ">
+
+
+<style>
+    .bannerTop {
+        width: 100%;
+        height: 270px;
+        overflow: hidden;
+    }
+
+    .bannerTopContainer {
+        height: 270px;
+    }
+
+    .bannerTopImage {
+        display: block;
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+        object-position: bottom center;
+    }
+
+    .bannerTopContent {
+        position: absolute;
+        top: 37%;
+        left: 0px;
+        padding: 0px 45%;
+    }
+
+    .bannerTopTitle {
+        text-align: center;
+        font-size: 20px;
+        padding: 10px;
+        color: #fff;
+    }
+</style>
+
+
+<div class="bloqueBannersTXTHome">
+    
+             <div class="btn btn-banners" style="display: none">
+                <a class="bgHTML" title='Pulsa aquí para editar banner' href=""><span class="fa fa-cog fa-lg btnConfigurarWidget"></span>&nbsp;Editar</a>
+            </div>
+            <div class="bg-txtInicio">
+                <div class="container">
+                    <div class="row">
+                        <div class="bloqueCentrado tituloSeccion">
+                            <h1>30 años contigo</h1>
+                            <p>Inmobiliaria R3 cumple 30 años. 
+Si buscas seriedad, profesionalidad y experiencia, R3 es tu inmobiliaria en León.</p>
+                            <p><a href="https://www.inmobiliariar3.com/contacto">Cont&aacute;ctanos</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        
+</div>
+
+
+</div><div class="tituloSeccion">
+<h1> Inmuebles Destacados</h1>
+</div><!-- Añadido Desde Propiedades de módulo --><div id="mID118522" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap ">
+
+
+
+<div class="container">
+
+
+    <!--SE OCULTA EL NOMBRE DEL MODULO
+    <div class="row">
+        <div class="col-xs-12 tituloSeccion">
+            <h1>Destacados venta</h1>
+        </div>
+    </div>-->
+
+    
+
+    <div class='row' style="margin-bottom: 15px">
+        
+
+        
+
+        
+    </div>
+</div>
+
+
+
+<div class="container" style="">
+    <div class="row" id="isotope_Mid118522" style="margin-left: -7px; margin-right: -7px;">
+
+
+
+        
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:inline;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/villarrodrigo_de_las_regueras/chalets_independientes/urbanizacion_el_caminon/ref-21762')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21762/20710384-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/villarrodrigo_de_las_regueras/chalets_independientes/urbanizacion_el_caminon/ref-21762'>Chalet Individual en el Caminón, 4 dormitorios en 2 plantas</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21762 </span> |
+                                </span>
+
+                                <span>
+                                    <span>200 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">375.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:none;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250814</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21762/20710384-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1391292" data-referencia="21762">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/villarrodrigo_de_las_regueras/chalets_independientes/urbanizacion_el_caminon/ref-21762" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/villarrodrigo_de_las_regueras/chalets_independientes/urbanizacion_el_caminon/ref-21762')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21762/20710384-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/villarrodrigo_de_las_regueras/chalets_independientes/urbanizacion_el_caminon/ref-21762">Chalet Individual en el Caminón, 4 dormitorios en 2 plantas</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12">Chalet Individual en dos plantas de 200 m² y 530 m² de parcela con 4 habitaciones (1 en planta baja) y 3 baños, salón, cocina amueblada y equipada, porche, terraza, trastero, amplio jardín y garaje para 2 coches. En el Caminón. Calefacción de gas individual. Certificación Energética: En trámite.</div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21762 </span> |
+                                </span>
+                                <span>
+                                    <span>200 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">375.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21708')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21708/20305143-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21708'>Piso alto en edificio rehabilitado zona Plaza Pícara</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21708 </span> |
+                                </span>
+
+                                <span>
+                                    <span>91 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">325.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250807</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21708/20305143-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1369427" data-referencia="21708">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21708" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21708')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21708/20305143-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21708">Piso alto en edificio rehabilitado zona Plaza Pícara</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Piso alto de 91 m² con 3 habitaciones, 2 baños, salón, cocina amueblada y equipada, trastero y ascensor. Edificio rehabilitado en República Argentina cerca de la Plaza de la Pícara Justina. Calefacción central de gas con contador. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21708 </span> |
+                                </span>
+                                <span>
+                                    <span>91 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">325.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/la_virgen_del_camino/chalets_adosados/ctra_astorga/ref-21492')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21492/18740714-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/la_virgen_del_camino/chalets_adosados/ctra_astorga/ref-21492'>Pareado seminuevo en urbanización cerrada. Excelentes calidades</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21492 </span> |
+                                </span>
+
+                                <span>
+                                    <span>210 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">319.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250807</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21492/18740714-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1291262" data-referencia="21492">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/la_virgen_del_camino/chalets_adosados/ctra_astorga/ref-21492" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/la_virgen_del_camino/chalets_adosados/ctra_astorga/ref-21492')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21492/18740714-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/la_virgen_del_camino/chalets_adosados/ctra_astorga/ref-21492">Pareado seminuevo en urbanización cerrada. Excelentes calidades</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Chalet Pareado seminuevo en urbanización cerrada de 210 m² y 225 m² de parcela con 3 habitaciones y 4 baños, salón, cocina amueblada y equipada, terraza, bajocubierta y garaje para 2 coches. Excelentes calidades. Calefacción de gas individual por suelo radiante. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21492 </span> |
+                                </span>
+                                <span>
+                                    <span>210 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">319.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21729')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21729/20437657-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21729'>Dúplex con dormitorio en planta baja y garaje próximo a San Marcos</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21729 </span> |
+                                </span>
+
+                                <span>
+                                    <span>125 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">370.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250805</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21729/20437657-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1378786" data-referencia="21729">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21729" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21729')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21729/20437657-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21729">Dúplex con dormitorio en planta baja y garaje próximo a San Marcos</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Piso Dúplex de 125 m² con 3 habitaciones (1 en planta baja) y 2 baños, salón, cocina amueblada y equipada, terrazas, trastero, garaje y ascensor. Próximo a San Marcos. Calefacción central con contador. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21729 </span> |
+                                </span>
+                                <span>
+                                    <span>125 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">370.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21752')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21752/20589882-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21752'>Piso de 200 m² alto todo exterior muy soleado al lado de Ordoño. Reformado</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21752 </span> |
+                                </span>
+
+                                <span>
+                                    <span>200 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;5 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">425.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250804</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21752/20589882-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1385432" data-referencia="21752">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21752" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21752')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21752/20589882-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21752">Piso de 200 m² alto todo exterior muy soleado al lado de Ordoño. Reformado</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Piso reformado al lado de Ordoño de 200 m² con 5 habitaciones y 3 baños, salón, cocina office amueblada y equipada, terrazas y ascensor. Alto, todo exterior y muy soleado. Calefacción central con cuenta-calorías. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21752 </span> |
+                                </span>
+                                <span>
+                                    <span>200 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;5 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">425.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21576')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21576/19488276-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21576'>Excelente piso en Alcázar de Toledo con garaje</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21576 </span> |
+                                </span>
+
+                                <span>
+                                    <span>185 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;6 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">375.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250728</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21576/19488276-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1332237" data-referencia="21576">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21576" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21576')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21576/19488276-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/pisos/centro_ciudad/ref-21576">Excelente piso en Alcázar de Toledo con garaje</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Excelente piso en Alcázar de Toledo de 185 m² con 6 habitaciones y 3 baños, salón, cocina amueblada y equipada, terraza, garaje y ascensor. Calefacción central con contador. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21576 </span> |
+                                </span>
+                                <span>
+                                    <span>185 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;6 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;3 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">375.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21518')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21518/18847322-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21518'>Bonito apartamento con garaje, soleado, al lado de la Plaza de la Pícara</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21518 </span> |
+                                </span>
+
+                                <span>
+                                    <span>85 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">250.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250716</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21518/18847322-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1298887" data-referencia="21518">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21518" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21518')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21518/18847322-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/duplex/centro_ciudad/ref-21518">Bonito apartamento con garaje, soleado, al lado de la Plaza de la Pícara</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Bonito apartamento soleado de 85 m² con 2 habitaciones y 2 baños, salón, cocina amueblada y equipada, trastero, garaje y ascensor. Al lado de la Plaza de la Pícara. Calefacción central con contador. Consumo (E): 260 Kwh/m²a. Emisiones (E): 55 KgCO2/m²a.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21518 </span> |
+                                </span>
+                                <span>
+                                    <span>85 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;2 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">250.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+                <!--COMIENZA BLOQUE DESTACADO::Sólo se muestra si es el primer elemento-->
+
+                <!--Bloque imagen-->
+                <div style="display:none;" class="DLFichaGuinotDestacada col-md-8 col-xs-12 ">
+                    <div class="contenedorImgDestacada">
+                        <div class="DLImagenDestacada" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/chalets_independientes/eras_de_renueva/ref-21660')" style="background-image: url('https://media.mobiliagestion.es/Portals/inmor3/Images/21660/20006624-large.jpg')">
+                        </div>
+
+                        <div class="bloqueDestacadoBlancoAlquiler">
+                            <div class="etiquetaNovedad">NOVEDAD</div>
+                            <div class="DLFichaTituloDestacado col-xs-12"><a class="anim" href='//www.inmobiliariar3.com/es/leon/chalets_independientes/eras_de_renueva/ref-21660'>Chalet en Eras exclusivo, nuevo, bien situado, con 2000 m² de finca</a></div>
+                            <div class="DLCaracteristicas">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21660 </span> |
+                                </span>
+
+                                <span>
+                                    <span>410 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;5 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">985.000&nbsp;€</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!--FIN BLOQUE DESTACADO::Sólo visible en la primera imagen-->
+
+
+
+                <div style="display:inline;" class='DLFichaGuinot col-md-4 col-xs-12'>
+
+                    <div class="DLFichaParent">
+                        
+                        <div class="row">
+                            <div class="DLFichaFecha hidden sort_Fecha">20250709</div>
+
+                           
+                           <div class="DLFichaImagen col-xs-12 text-center">
+                            
+                                <div class="container_image">
+                                    <div class="carousel-images owl-carousel">
+                                        <img class="anim" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21660/20006624-large.jpg" />
+                                    </div>
+                                    <div class="controles" data-loaded="false" data-idinmueble="1355990" data-referencia="21660">
+                                        <a href="#" class="control anterior anim" data-direccion="anterior"><i class="fa fa-angle-left"></i></a>
+                                        <a href="//www.inmobiliariar3.com/es/leon/chalets_independientes/eras_de_renueva/ref-21660" class="gotoInmueble">&nbsp;</a>
+                                        <a href="#" class="control siguiente anim" data-direccion="siguiente"><i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <!--<div class="DLimagenNormal col-xs-12">
+                                <img class="imagenFichaDL" onclick="NavegarInmueble('//www.inmobiliariar3.com/es/leon/chalets_independientes/eras_de_renueva/ref-21660')" src="https://media.mobiliagestion.es/Portals/inmor3/Images/21660/20006624-large.jpg" />
+                            </div>-->
+
+                            <div class="DLFichaTituloNormal col-xs-12"><a href="//www.inmobiliariar3.com/es/leon/chalets_independientes/eras_de_renueva/ref-21660">Chalet en Eras exclusivo, nuevo, bien situado, con 2000 m² de finca</a></div>
+                            <!--<div class="DLFichaResumen col-xs-12"><p>Chalet exclusivo de 410 m² y 2200 m² de parcela con 5 habitaciones y 4 baños, salón, cocina amueblada y equipada y garaje para 2 coches. Nuevo, bien situado. Calefacción de pellets por suelo radiante. Certificación Energética: En trámite.</p></div>-->
+
+                            <div class="DLCaracteristicas col-xs-12">
+                                <span>
+                                    <span class="ListadoRef">Ref. 21660 </span> |
+                                </span>
+                                <span>
+                                    <span>410 m<sup>2</sup> |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;5 Habitaciones |</span>
+                                </span>
+                                <span>
+                                    <span>&nbsp;4 Baños</span>
+                                </span>
+                            </div>
+                            <div class="DLFichaPrecioDestacada col-xs-12">
+                                <div class="DLFichaPrecioAlquilerDestacada"></div>
+                                <div class="DLFichaPrecioVentaDestacada"><span class="sort_Precio">985.000&nbsp;€</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            
+    </div>
+</div>
+
+
+<script type="text/javascript">
+    $(window).load(function () {
+        /*  VARIABLES   */
+        var $isotope = $('#isotope_Mid118522');
+        var filtrosIsotope = [];
+
+        repaginarElementos();
+
+        /*  INICIALIZAMOS ISOTOPE   */
+        $isotope.isotope({
+            itemSelector: '#isotope_Mid118522 .DLFicha',
+            getSortData: {
+                nombre: '.sort_Name',
+                precio: function (itemElem) {
+                    var precio = $(itemElem).find('.sort_Precio').text();
+                    return parseFloat(precio.replace(/\./g, ''));
+                },
+                fecha: '.sort_Fecha'
+            },
+            sortAscending: {
+                nombre: true,
+                precio: true,
+                fecha: false
+            }
+        });
+
+        // PAGINACION
+        $(function () {
+            $('#paginacion').pagination({
+                items: $('.DLFicha').length,
+                itemsOnPage: 4,
+                onPageClick: function (pageNumber, event) {
+                    $isotope.isotope({ filter: selector });
+                }
+            });
+        });
+
+
+        var repaginado = false;
+
+        function repaginarElementos() {
+            if (repaginado) {
+                repaginado = false;
+                return
+            }
+            $elementosPorPagina = 4
+            numeroPagina = 1;
+            k = 0;
+            $.each($(".DLFicha"), function (i, item) {
+                // Calculamos el numero de pagina
+                if (k >= $elementosPorPagina) {
+                    k = 0;
+                    numeroPagina++;
+                }
+                k++;
+                // Añadimos la clase correspondiente  a cada elemento
+                $(item).removeClass(function (index, css) {
+                    return (css.match(/(^|\s)pagina-\S+/g) || []).join(' ');
+                });
+                $(item).addClass('pagina-' + numeroPagina);
+            });
+            repaginado = true;
+        }
+
+        /*  FILTERS ISOTOPE */
+        $('#filters_Mid118522 li').click(function () {
+            $("#filters_Mid118522").find("li.active").removeClass("active");
+            var selector = $(this).attr('data-filter');
+            $isotope.isotope({ filter: selector });
+            $(this).addClass("active");
+
+            // Cambiamos el text del dropdown
+            $("#dropdown_filter__Mid118522").html($(this).text() + ' <span class="caret"></span>');
+
+            // Cerramos el dropdown
+            $("#dropdown_filter__Mid118522").dropdown('toggle');
+            return false;
+        });
+
+        /*  SORTER ISOTOPE  */
+        $('#sorter_Mid118522 li').click(function () {
+            $("#sorter_Mid118522").find("li.active").removeClass("active");
+            var selector = $(this).attr('data-sort');
+            $isotope.isotope({ sortBy: selector });
+
+            $(this).addClass("active");
+
+            // Cambiamos el text del dropdown
+            $("#dropdown_sorter__Mid118522").html($(this).text() + ' <span class="caret"></span>');
+
+            // Cerramos el dropdown
+            $("#dropdown_sorter__Mid118522").dropdown('toggle');
+            return false;
+        });
+
+        /*  SWITCH GRID/LIST VIEW   */
+        $('#view_Mid118522 li').click(function () {
+            $("#view_Mid118522").find("li.active").removeClass("active");
+            var selector = $(this).attr('data-sort');
+
+            $(this).addClass("active");
+
+            // Cambiamos el text del dropdown
+            $("#dropdown_view__Mid118522").html($(this).find('a').html() + ' <span class="caret"></span>');
+
+            // Cerramos el dropdown
+            $("#dropdown_view__Mid118522").dropdown('toggle');
+
+            var visualizacion = $(this).find('a').data('visualizacion');
+
+            if (visualizacion == "grid") {
+                $('#isotope_Mid118522').removeClass('listView')
+                $('#isotope_Mid118522').removeClass('listSimpleView');
+            } else if (visualizacion == "list") {
+                $('#isotope_Mid118522').addClass('listView');
+                $('#isotope_Mid118522').removeClass('listSimpleView');
+            } else {
+                $('#isotope_Mid118522').addClass('listSimpleView');
+                $('#isotope_Mid118522').removeClass('listView');
+            }
+            //Refrescamos el isotope
+            $isotope.isotope();
+            return false;
+        });
+    });
+
+	$(document).ready(function () {
+		$('#infoListado').DataTable();
+
+		getImages();
+
+		$(".DLFichaResumen").dotdotdot();
+	});
+
+	// Establecemos src de las imagenes que se estan visualizando, asi evitamos peticiones al servidor
+	function getImages() {
+		$.each($('.DLFichaImagen'), function (index, item) {
+			if (typeof $(item).find('img').attr('src') == 'undefined' || $(item).find('img').attr('src') == '')
+				$(item).find('img').attr('src', $(item).find('img').data('src'));
+		});
+	}
+</script>
+
+<script type="text/javascript">
+	/*
+	 * Plugin que igual el alto de todas las fichas
+	 * */
+	this.EqualHeight = (function () {
+		function EqualHeight() {
+			this.item = $('.DLFichaParent');
+
+			this.bindEvents();
+		}
+
+		EqualHeight.prototype.equalHeight = function () {
+			var self, highestBox;
+			self = this;
+
+			highestBox = 0;
+			self.item.each(function (index, item) {
+				if ($(item).height() > highestBox) {
+					highestBox = $(item).height();
+				}
+			});
+			self.item.height(highestBox);
+			console.log(highestBox);
+		};
+
+		EqualHeight.prototype.bindEvents = function () {
+			var self;
+			self = this;
+
+			self.equalHeight();
+		};
+
+		return EqualHeight;
+	})();
+
+	$(document).ready(function () {
+		equalHeight = new EqualHeight();
+	});
+</script>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.carousel-images').owlCarousel({
+            items: 1,
+            autoHeight: false,
+            nav: false,
+            dots: false,
+            loop: true,
+            mouseDrag: false,
+        });
+
+        $(document).on('click', '.control', function (e) {
+            e.preventDefault();
+            var obj = $(this);
+            var owl = obj.parents('.container_image').find('.owl-carousel');
+            var controles = obj.parents('.controles');
+            var idInmueble = controles.data('idinmueble');
+            var referencia = controles.data('referencia');
+            var direccion = obj.data('direccion');
+
+            if (controles.data('loaded') == true) {
+                if (direccion == 'anterior')
+                    owl.trigger('prev.owl.carousel', [300]);
+                else
+                    owl.trigger('next.owl.carousel', [300]);
+                return;
+            }
+            controles.data('loaded', true);
+
+            $.ajax({
+                type: 'GET',
+                url: window.location.protocol + '//' + window.location.hostname + '/desktopmodules/inmobs3/WebRequest.ashx?type=GetImagesInmueble&idInmueble=' + idInmueble,
+                async: false,
+                success: function (data) {
+                    if (data != null && data.length > 0) {
+                        $.each(data, function (i, item) {
+                            if (i == 0)
+                                return;
+
+                            var row = '<img class="anim" src="//media.mobiliagestion.es/Portals/inmor3/Images/' + referencia + '/' + item + '-large.jpg" />';
+                            owl.trigger('add.owl.carousel', [$(row)]);
+                        });
+
+                        owl.trigger('refresh.owl.carousel', [300]);
+
+                        if (direccion == 'anterior')
+                            owl.trigger('prev.owl.carousel', [300]);
+                        else
+                            owl.trigger('next.owl.carousel', [300]);
+                    }
+                }
+            });
+        });
+    });
+</script> 
+
+
+</div><div id="mID118521" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap  BNNRpromo">
+
+		<div class="container">
+<div class="row">
+<div class="tituloSeccion">
+<h1>Promociones destacadas obra nueva</h1>
+	</div>
+	</div>
+			<div class="row layoutBanners">
+	
+		
+		
+		<div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 text-center">
+			<div class="itemBanner">
+				<img src="/Portals/inmor3/Images/banner/1661/1661.jpg" />
+				<div class="BGinfoBNNR">
+					<h3>Edificio Londres</h3>
+				<h2><a class="linItem" title='Edificio Londres' href="/es/promo-26">Edificio Londres</a></h2>
+					<p class="text">Viviendas en Lastra bien orientadas, rodeadas de zonas verdes</p>
+					</div>
+			</div>
+			<a class="anim" title='Edificio Londres' href="/es/promo-26">Infórmate</a>
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 text-center">
+			<div class="itemBanner">
+				<img src="/Portals/inmor3/Images/banner/1662/1662.jpg" />
+				<div class="BGinfoBNNR">
+					<h3>Chalets en La Candamia</h3>
+				<h2><a class="linItem" title='Chalets en La Candamia' href="/es/promo-20">Chalets en La Candamia</a></h2>
+					<p class="text">Promoción de 21 viviendas unifamiliares en Candamia, próxima entrega.</p>
+					</div>
+			</div>
+			<a class="anim" title='Chalets en La Candamia' href="/es/promo-20">Infórmate</a>
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 text-center">
+			<div class="itemBanner">
+				<img src="/Portals/inmor3/Images/banner/11458/11458.jpg" />
+				<div class="BGinfoBNNR">
+					<h3>ALN27</h3>
+				<h2><a class="linItem" title='ALN27' href="https://www.inmobiliariar3.com/es/promo-32">ALN27</a></h2>
+					<p class="text">Obra nueva zona Maristas, con garaje, terraza, aerotermia y calidades de lujo.</p>
+					</div>
+			</div>
+			<a class="anim" title='ALN27' href="https://www.inmobiliariar3.com/es/promo-32">Infórmate</a>
+		</div>
+
+
+	
+			</div>
+			<div class="row">
+<div class="col-xs-12 text-center">
+<p>Encuentra lo que necesitas dentro de nuestra amplia cartera de promociones de Obra nueva</p>
+	<a class="btn btn-bnnr anim" href="/promociones">Ver más obra nueva</a>
+	</div>
+	</div>
+		</div>
+	
+
+
+</div><div id="mID118523" class="desktopmodules_enhancedhtml_enhancedhtml_ascx ModuleWrap "><div class="bg-txtVende">
+<div class="container">
+<div class="row">
+<div class="col-xs-12 col-sm-12 col-md-12 ">
+<div class="textoInfo">
+<h1 class="titulo">&iquest;Necesitas vender o alquilar tu casa? <br />
+Conf&iacute;a en R3</h1>
+<a class="btn btn-bnnr anim" href="/es/contacto">Cont&aacute;ctanos</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="tituloSeccion">
+<h1>La mayor oferta inmobiliaria de León</h1>
+</div><!-- Añadido Desde Propiedades de módulo --><div id="mID118520" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap ">
+
+		<div class="container">
+
+			<div class="row layoutBanners">
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Pisos y Apartamentos  en Venta en León'  href="/es/venta-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">
+				<img src="/Portals/inmor3/Images/banner/1643/1643.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Pisos y Apartamentos  en Venta en León' href="/es/venta-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">Pisos y Apartamentos  en Venta en León</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Pisos y Apartamentos  en Venta en León'  href="/es/venta-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">Pisos y Apartamentos  en Venta en León</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Casas y Chalets en Venta en Leon'  href="/es/venta-casas-casas~chalets_adosados~chalets_independientes/en-leon-leon">
+				<img src="/Portals/inmor3/Images/banner/1660/1660.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Casas y Chalets en Venta en Leon' href="/es/venta-casas-casas~chalets_adosados~chalets_independientes/en-leon-leon">Casas y Chalets en Venta en Leon</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Casas y Chalets en Venta en Leon'  href="/es/venta-casas-casas~chalets_adosados~chalets_independientes/en-leon-leon">Casas y Chalets en Venta en Leon</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Alquiler de Pisos en León'  href="/es/alquiler-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">
+				<img src="/Portals/inmor3/Images/banner/1644/1644.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Alquiler de Pisos en León' href="/es/alquiler-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">Alquiler de Pisos en León</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Alquiler de Pisos en León'  href="/es/alquiler-pisos-apartamentos~aticos~duplex~pisos/en-leon-leon">Alquiler de Pisos en León</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Promociones Obra Nueva'  href="/promociones">
+				<img src="/Portals/inmor3/Images/banner/1646/1646.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Promociones Obra Nueva' href="/promociones">Promociones Obra Nueva</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Promociones Obra Nueva'  href="/promociones">Promociones Obra Nueva</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Locales y Oficinas en Venta en León'  href="/es/venta-locales~oficinas-locales_comerciales~oficinas/en-leon-leon">
+				<img src="/Portals/inmor3/Images/banner/1647/1647.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Locales y Oficinas en Venta en León' href="/es/venta-locales~oficinas-locales_comerciales~oficinas/en-leon-leon">Locales y Oficinas en Venta en León</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Locales y Oficinas en Venta en León'  href="/es/venta-locales~oficinas-locales_comerciales~oficinas/en-leon-leon">Locales y Oficinas en Venta en León</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+		
+		
+		<div class="col-xs-12 col-sm-4">
+			<div class="itemBanner"><a title='Alquiler de Locales Comerciales  en León'  href="/es/alquiler-locales/en-leon-leon">
+				<img src="/Portals/inmor3/Images/banner/1645/1645.jpg" />
+				
+				<div class="overlay">
+					<p class="text"></p>
+				</div>
+
+				<h2>
+                    <div>
+                        <a class="linItem"  title='Alquiler de Locales Comerciales  en León' href="/es/alquiler-locales/en-leon-leon">Alquiler de Locales Comerciales  en León</a>
+                    </div>
+                </h2>
+			</a></div>
+			<h3>
+                <div>
+                    <a title='Alquiler de Locales Comerciales  en León'  href="/es/alquiler-locales/en-leon-leon">Alquiler de Locales Comerciales  en León</a>
+                </div>
+                
+            </h3>
+
+		</div>
+
+
+	
+			</div>
+		</div>
+	
+
+
+</div>
+</div>
+    
+</div>
+
+<div id="pie">
+    <div id="ContenedorFijoPie">
+        <div id="ctl00_pSMasterContent_ctl00_ZenContent12" class="FooterPane">
+	<div id="mID118516" class="desktopmodules_inmobs3_inmomodule_ascx ModuleWrap ">
+
+
+<div class="pie">
+    <div class="container anchoPieMenu">
+        <div class="row" style="">
+            <div class="col-xs-12 col-sm-3 col-md-3 logopie">
+                <a href="/">
+                    <img src="/Portals/inmor3/Images/logo.png"></a><br>
+                <ul class="list-inline">
+                    <li style=""><a href="https://www.facebook.com/inmobiliariar3" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                    <li style=""><a href="https://www.instagram.com/inmobiliaria.r3" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                    <li style=""><a href="https://www.youtube.com/channel/UCFZNG1MmdYXKpasqiUbMvUw" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
+                    <li style=""><a href="https://www.instagram.com/inmobiliaria.r3" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                    <li style="display:none !important;"><a href="" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                    <li style="display:none !important;"><a href="" target="_blank"><i class="mob mob-tik-tok" aria-hidden="true"></i></a></li>
+
+                </ul>
+
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-6 menuPie text-right">
+                <h6>Mapa del sitio:</h6>
+                <div class="bloqueMenuPie">
+                    <ul class="list-inline">
+                        <li class="menuInicio"><a href="/">Inicio</a></li>
+                        <li class="menuComprar" style='display: block-inline'><a href="/es/venta">Venta</a></li>
+                        <li class="menuAlquilar" style='display: block-inline'><a href="/es/alquiler">Alquiler</a></li>
+                        <li class="menuPromociones"><a href="/promociones">Promociones</a></li>
+                        <li class="menuComercializados"><a href="/comercializados">Comercializados</a></li>
+                        <li class="menuContacto"><a href="/contacto">Contacto</a></li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-3 col-md-3 textoPie">
+                <h6>Contáctanos</h6>
+                <span>Gran Vía de San Marcos 19<br>
+                    24001 – LEÓN</span>
+
+                <div class="telefonosPie">
+                    <a style="" href="tel:987222333">987 222 333</a>
+                    
+                    <a style="display:none !important;" href="tel:"></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+<div class="container-fluid subpie">
+    <div class="row" style="">
+        <div class="col-xs-12 text-center links copyright">
+            <!--<p> &copy; 2025 Inmobiliaria R3</p>-->
+            <p>© 2022 Inmobiliaria R3 |<a href="/aviso-legal">Aviso legal</a> | <a href="/proteccion-de-datos">Protección de datos</a> | <a href="/cookies">Cookies</a> | <a href="http://www.mobiliagestion.es" target="_blank">Creado con Mobilia</a></p>
+        </div>
+    </div>
+</div>
+
+
+</div>
+</div>
+    </div>
+</div>
+
+
+    </div>
+    </div>
+    
+<script src='/Portals/inmor3/css/bootstrap/js/bootstrap.min.js'></script>
+<script src='/app_support/js/bootbox.min.js'></script>
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl00_radScriptManager1_TSM');//]]>
+</script>
+<script type='text/javascript' src='/app_support/js/RevolutionSlider-1.4.5/js/jquery.themepunch.tools.min.js'></script><script type='text/javascript' src='/app_support/js/RevolutionSlider-1.4.5/js/jquery.themepunch.revolution.min.js'></script><script type='text/javascript' src='/app_support/js/selectpicker-1.12.4/js/bootstrap-select.min.js'></script><script type='text/javascript' src='/app_support/js/autoNumeric-1.9.8/autoNumeric.js'></script><script type='text/javascript' src='/design/themes/InmoBS3/bootstrap/js/moment-with-langs.js'></script><script type='text/javascript' src='/design/themes/InmoBS3/bootstrap/js/bootstrap-datetimepicker.min.js'></script><script type='text/javascript' src='/design/themes/InmoBS3/bootstrap/js/bootstrap-datetimepicker.es.js'></script><script type='text/javascript' src='/app_support/openlayers5/ol.js'></script><script type='text/javascript' src='//static.mobiliagestion.es/app_support/js/markerclusterer_compiled.js'></script><script type='text/javascript' src='//static.mobiliagestion.es/app_support/js/DataTables-1.10.4/media/js/jquery.dataTables.min.js'></script><script src='//static.mobiliagestion.es/app_support/js/jquery.simplePagination.js'></script><script src='//static.mobiliagestion.es/app_support/js/jquery.isotope.pkgd.min.js'></script><script src='//static.mobiliagestion.es/app_support/js/jquery.easing.1.3.js'></script><script src='//static.mobiliagestion.es/app_support/js/dotdotdot-1.8.1/jquery.dotdotdot.min.js'></script><script type='text/javascript' src='//static.mobiliagestion.es/app_support/owl_2.3.4/owl.carousel.min.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadAjaxManager, {"_updatePanels":"","ajaxSettings":[],"clientEvents":{OnRequestStart:"",OnResponseEnd:""},"defaultLoadingPanelID":"","enableAJAX":true,"enableHistory":false,"links":[],"styles":[],"uniqueID":"ctl00$ctl02","updatePanelsRenderMode":0}, null, null, $get("ctl00_ctl02"));
+});
+//]]>
+</script>
+</form>
+    </body>
+</html>
